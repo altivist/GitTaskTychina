@@ -1,0 +1,5 @@
+.vscode/
+.vscode-ctags
+*.o
+*.obj
+myprog
